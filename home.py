@@ -10,7 +10,8 @@ st.write("Bienvenido, selecciona la aplicación que deseas abrir:")
 apps = {
     "Validación Marsh": "https://engel1409-extrae-datos-pdf-app-jtdzw5.streamlit.app",
     "Validación Adventista": "https://calculoaventistagit-wpkvshv6uk3uz3xqhuqt4z.streamlit.app",
-    "Firma PDF ": "https://firmador-pdf-9i4vmynbj9gf2ycfjh6hto.streamlit.app/"
+    "Firma PDF ": "https://firmador-pdf-9i4vmynbj9gf2ycfjh6hto.streamlit.app/",
+    "Filtro Polizas TXT ": "https://filtratxtpolizas-2ujrfglm7h2yiyhu8qxfdt.streamlit.app/"
 }
 
 # Mostrar botones en columnas
